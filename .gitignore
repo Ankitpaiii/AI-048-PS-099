@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+output/matching_logs/*.log
+output/price_breakdowns/*.txt
+output/settlement_statements/*.txt
+.venv/
+venv/
