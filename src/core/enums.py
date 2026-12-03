@@ -1,7 +1,9 @@
+
 """
 Core enumerations for the Freight Exchange system.
 Team AI-048 | PS-099
 """
+
 from enum import Enum
 
 
